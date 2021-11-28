@@ -7,4 +7,4 @@ BTW, the sqi work on mode 3.
 ## Steps of upload
 
 1. Upload the `BOOT.BIN` at QSPI Flash address `0x0`
-2. Upload the `image.ub` at QSPI Flash address '0x140000`
+2. Upload the `image.ub` at QSPI Flash address `0x140000`
